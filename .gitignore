@@ -1,0 +1,10 @@
+*.pdf
+/md
+.venv
+.github/
+*.docx
+*.xlsx
+*.zip
+*.xml
+_*
+team*.md
